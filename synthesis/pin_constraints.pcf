@@ -1,0 +1,28 @@
+# ##############################################################################
+
+# iCEcube PCF
+
+# Version:            2020.12.27943
+
+# File Generated:     Aug 7 2025 12:48:44
+
+# Family & Device:    iCE40HX8K
+
+# Package:            CB132
+
+# ##############################################################################
+
+###IOSet List 12
+set_io LED[0] J11
+set_io LED[4] L12
+set_io TX_OUT M9
+set_io CLK P7
+set_io LED[1] K11
+set_io LED[3] K14
+set_io LED[5] L14
+set_io LED[7] N14
+set_io LED[2] K12
+set_io LED[6] M12
+set_io NRST P8
+set_io RX_IN P14
+
